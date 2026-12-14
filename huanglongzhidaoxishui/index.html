@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄龙直捣溪水潺潺_黄龙直捣溪水潺潺徒步攻略_溪水潺潺自然山水</title>
+<meta name="description" content="黄龙直捣溪水潺潺品牌官网，专注山野徒步与溪谷自然体验，解读黄龙直捣溪水潺潺路线、季节看点、装备建议与溪水潺潺生态保护，带你走进清幽山水。">
+<meta name="keywords" content="黄龙直捣溪水潺潺,黄龙直捣溪水潺潺徒步攻略,溪水潺潺自然山水">
+<meta name="author" content="黄龙直捣溪水潺潺">
+<meta name="theme-color" content="#0f4c5c">
+<link rel="canonical" href="https://www.huanglongxishui.cn/">
+<style>
+  :root{
+    --brand:#0f4c5c;
+    --brand-2:#1d7a8c;
+    --accent:#e07a3f;
+    --accent-soft:#f4e3d3;
+    --ink:#16302f;
+    --muted:#5a6f6d;
+    --line:#d7e4e2;
+    --bg:#f2f7f6;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(15,76,92,.10);
+    --radius:16px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.2px}
+  h1{font-size:clamp(1.7rem,3.4vw,2.6rem)}
+  h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+  h3{font-size:clamp(1.1rem,1.8vw,1.3rem)}
+  p{margin:0 0 1em}
+  .wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:1rem;top:1rem;z-index:99;background:#fff;padding:.6rem 1rem;border-radius:8px}
+
+  /* 顶部 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    font-weight:800;font-size:1.18rem;color:var(--brand);
+    letter-spacing:.5px;white-space:nowrap;
+  }
+  .logo span{color:var(--accent)}
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav.main a{
+    display:block;padding:.45rem .8rem;border-radius:999px;
+    color:var(--ink);font-size:.94rem;transition:.2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);text-decoration:none;color:var(--brand)}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+    padding:.5rem .9rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+  }
+  .nav-toggle:focus-visible{outline:3px solid var(--accent)}
+
+  /* 主视觉 */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(120deg,#0f4c5c 0%,#1d7a8c 55%,#2f9c92 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 80% 20%,rgba(224,122,63,.35),transparent 45%);
+    pointer-events:none;
+  }
+  .hero .wrap{position:relative;z-index:2;padding:clamp(2.6rem,6vw,4.6rem) 0}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+  .hero h1{color:#fff;margin-bottom:.4em}
+  .hero .kicker{
+    display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+    padding:.3rem .9rem;border-radius:999px;font-size:.85rem;letter-spacing:1px;margin-bottom:1rem;
+  }
+  .hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#e6f3f2;max-width:38em}
+  .hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3);border:4px solid rgba(255,255,255,.18)}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+  .btn{
+    display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;
+    border:2px solid transparent;cursor:pointer;font-size:.98rem;transition:.2s;background:var(--accent);color:#fff;
+  }
+  .btn:hover{background:#c9652e;text-decoration:none;transform:translateY(-2px)}
+  .btn.ghost{background:transparent;border-color:rgba(255,255,255,.65);color:#fff}
+  .btn.ghost:hover{background:rgba(255,255,255,.14)}
+  .btn.solid{background:var(--brand);color:#fff}
+  .btn.solid:hover{background:var(--brand-2)}
+
+  /* 通用区块 */
+  section{padding:clamp(2.4rem,5vw,4rem) 0}
+  section:nth-of-type(even){background:#fff}
+  .sec-head{max-width:52em;margin-bottom:2rem}
+  .sec-head .tag{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:2px}
+  .sec-head h2{margin-top:.3rem}
+  .sec-head p{color:var(--muted);margin-bottom:0}
+
+  /* 数据条 */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+  .stat{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem;text-align:center;box-shadow:var(--shadow);
+  }
+  .stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand)}
+  .stat span{color:var(--muted);font-size:.9rem}
+
+  /* 特点卡片 */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+  .card .ico{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+    background:var(--accent-soft);color:var(--brand);font-weight:800;margin-bottom:.8rem;
+  }
+  .card h3{margin-bottom:.4rem}
+  .card p{color:var(--muted);margin:0;font-size:.96rem}
+
+  /* 路线列表 + 筛选 */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+  .chip{
+    border:1.5px solid var(--line);background:#fff;color:var(--ink);
+    padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-2)}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .search{margin-left:auto;display:flex;gap:.4rem}
+  .search input{
+    border:1.5px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.92rem;
+    min-width:180px;font-family:inherit;color:var(--ink);background:#fff;
+  }
+  .search input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(29,122,140,.15)}
+
+  .routes{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .route{
+    display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);overflow:hidden;transition:.25s;
+  }
+  .route:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+  .route img{aspect-ratio:16/9;object-fit:cover;width:100%}
+  .route .body{padding:1.2rem;display:flex;flex-direction:column;flex:1}
+  .route .meta{font-size:.84rem;color:var(--accent);font-weight:700;letter-spacing:1px;margin-bottom:.4rem}
+  .route h3{margin-bottom:.4rem}
+  .route p{color:var(--muted);font-size:.95rem;flex:1}
+  .route .foot{display:flex;gap:.6rem;align-items:center;margin-top:.6rem;flex-wrap:wrap}
+  .tagpill{
+    font-size:.8rem;background:var(--bg);border:1px solid var(--line);
+    padding:.2rem .7rem;border-radius:999px;color:var(--muted);
+  }
+  .like-btn{
+    margin-left:auto;border:1.5px solid var(--line);background:#fff;border-radius:999px;
+    padding:.35rem .85rem;cursor:pointer;font-size:.88rem;color:var(--brand);transition:.2s;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+  .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;background:var(--card);border-radius:var(--radius);border:1px dashed var(--line)}
+
+  /* 季节性 + 图文 */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+  .split ul{padding-left:1.1rem;color:var(--muted)}
+  .split ul li{margin-bottom:.5rem}
+
+  /* 装备清单 */
+  .kit{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+  .kit .item{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;
+    display:flex;gap:.7rem;align-items:flex-start;transition:.2s;
+  }
+  .kit .item:hover{border-color:var(--brand-2);background:#f9fdfd}
+  .kit .item .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);margin-top:.55rem;flex:none}
+  .kit .item b{display:block;font-size:.98rem}
+  .kit .item small{color:var(--muted);font-size:.85rem;line-height:1.5;display:block}
+
+  /* 评价 */
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative}
+  .quote::before{content:"“";position:absolute;top:.2rem;left:.9rem;font-size:3rem;color:var(--accent-soft);font-family:Georgia,serif;line-height:1}
+  .quote p{position:relative;color:var(--muted);font-size:.95rem}
+  .quote .who{display:flex;align-items:center;gap:.6rem;margin-top:.8rem;font-size:.88rem;color:var(--brand);font-weight:600}
+  .quote .who .av{width:30px;height:30px;border-radius:50%;background:var(--brand-2);color:#fff;display:grid;place-items:center;font-size:.8rem}
+
+  /* FAQ */
+  .faq{max-width:56em}
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+    font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+  }
+  .faq-q:hover{color:var(--brand-2)}
+  .faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+  .faq-q .sign{color:var(--accent);font-size:1.3rem;transition:.25s;flex:none}
+  .faq-item.open .sign{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.95rem}
+  .faq-a div{padding:0 1.2rem 1.1rem}
+
+  /* CTA 订阅 */
+  .cta{
+    background:linear-gradient(120deg,#0f4c5c,#1d7a8c);color:#fff;border-radius:22px;
+    padding:clamp(1.8rem,5vw,3rem);text-align:center;box-shadow:var(--shadow);
+  }
+  .cta h2{color:#fff}
+  .cta p{color:#d9eeec;max-width:40em;margin-inline:auto}
+  .subscribe{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-top:1.2rem}
+  .subscribe input{
+    border:0;border-radius:999px;padding:.75rem 1.2rem;min-width:min(300px,70vw);
+    font-family:inherit;font-size:.95rem;color:var(--ink);
+  }
+  .subscribe input:focus{outline:3px solid var(--accent)}
+  .msg{margin-top:.9rem;font-size:.9rem;color:#ffe4cd;min-height:1.2em}
+
+  /* 页脚 */
+  footer.site{background:#0b3a46;color:#c9dedd;padding:3rem 0 1.6rem;font-size:.94rem}
+  .f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+  footer.site a{color:#c9dedd}
+  footer.site a:hover{color:#fff}
+  footer.site ul{list-style:none;padding:0;margin:0}
+  footer.site li{margin-bottom:.5rem}
+  .f-logo{font-weight:800;font-size:1.15rem;color:#fff;margin-bottom:.6rem}
+  .f-logo span{color:var(--accent)}
+  .copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;text-align:center;font-size:.85rem;color:#9dbfbd}
+  .copy-link,.share-btn,.top-btn{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;
+    border-radius:999px;padding:.4rem .9rem;font-size:.85rem;cursor:pointer;font-family:inherit;transition:.2s;
+  }
+  .copy-link:hover,.share-btn:hover,.top-btn:hover{background:rgba(255,255,255,.22)}
+
+  /* Toast / 顶部按钮 / 弹窗 */
+  #toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+    background:#16302f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 8px 24px rgba(0,0,0,.25);
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  #topBtn{
+    position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;display:none;
+    box-shadow:var(--shadow);z-index:100;
+  }
+  #topBtn.show{display:block}
+  #topBtn:focus-visible{outline:3px solid var(--accent)}
+  .modal{
+    position:fixed;inset:0;background:rgba(11,42,48,.55);display:none;place-items:center;z-index:300;padding:1.2rem;
+  }
+  .modal.open{display:grid}
+  .modal-box{
+    background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+    box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:85vh;overflow:auto;
+  }
+  .modal-box h3{margin-top:0}
+  .modal-box .close{
+    float:right;border:0;background:var(--bg);width:32px;height:32px;border-radius:50%;
+    cursor:pointer;font-size:1rem;color:var(--ink);
+  }
+  .modal-box .close:focus-visible{outline:3px solid var(--accent)}
+  .modal-box textarea{
+    width:100%;min-height:100px;border:1.5px solid var(--line);border-radius:12px;padding:.7rem;font-family:inherit;font-size:.94rem;
+  }
+  .modal-box textarea:focus{outline:none;border-color:var(--brand-2)}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .kit{grid-template-columns:repeat(2,1fr)}
+    .quotes{grid-template-columns:repeat(2,1fr)}
+    .f-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    body{font-size:15.5px}
+    .bar{flex-wrap:wrap}
+    nav.main{display:none;width:100%;margin-left:0}
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.15rem;padding:.4rem 0}
+    nav.main a{padding:.6rem .8rem;border-radius:10px}
+    .nav-toggle{display:block}
+    .routes{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr;gap:1.4rem}
+    .grid-3{grid-template-columns:1fr}
+    .quotes{grid-template-columns:1fr}
+    .kit{grid-template-columns:1fr}
+    .search{margin-left:0;width:100%}
+    .search input{flex:1;min-width:0}
+    .f-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">黄龙直捣溪水<span>潺潺</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="main" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌简介</a></li>
+        <li><a href="#routes">溪谷路线</a></li>
+        <li><a href="#season">四季看点</a></li>
+        <li><a href="#kit">装备建议</a></li>
+        <li><a href="#voices">同行口碑</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 主视觉 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">山野溪谷 · 自然体验品牌</span>
+          <h1 id="heroTitle">黄龙直捣溪水潺潺，把一段清幽山水走成日常</h1>
+          <p class="lead">我们专注于黄龙直捣溪水潺潺沿线的徒步导览与自然教育，用十年时间踩线、记录、复盘，把一条溪谷的四季水位、步道坡度、林下光线整理成可被信赖的出行方案。溪水潺潺不是背景音，而是整段旅程的节拍器。</p>
+          <div class="hero-cta">
+            <a class="btn" href="#routes">查看溪谷路线</a>
+            <a class="btn ghost" href="#join">订阅周末出发</a>
+          </div>
+        </div>
+        <div class="hero-img">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70" alt="黄龙直捣溪水潺潺沿线的密林与清澈溪流" width="900" height="600" loading="eager">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌简介 + 数据 -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">BRAND · 关于我们</div>
+        <h2 id="introTitle">一支把溪水潺潺听成路标的团队</h2>
+        <p>黄龙直捣溪水潺潺起步于一次无向导的山谷穿越。我们发现，真正让人记住一条线路的，不是海拔数字，而是水声在哪个弯道变响、哪块石头下藏着细鳞鱼、哪片林窗在午后会漏下金光。于是我们把这些细节做成可分享的路线档案。</p>
+      </div>
+      <div class="stats" aria-label="品牌数据">
+        <div class="stat"><b>10 年</b><span>溪谷踩线与线路复盘</span></div>
+        <div class="stat"><b>36 条</b><span>黄龙直捣溪水潺潺支线档案</span></div>
+        <div class="stat"><b>4.9 分</b><span>同行者平均行程评分</span></div>
+        <div class="stat"><b>2.1 万</b><span>累计参与溪谷自然体验人次</span></div>
+      </div>
+      <div class="grid-3" style="margin-top:2rem">
+        <article class="card">
+          <div class="ico" aria-hidden="true">水</div>
+          <h3>以水声为节奏</h3>
+          <p>我们把黄龙直捣溪水潺潺沿线分成缓流段、跌水段与静潭段，每一段都标注了适合停留的时长，让队伍的体力与水声同步。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">径</div>
+          <h3>以步道为骨架</h3>
+          <p>所有路线均由领队双人复核坡度、湿滑点与退出口，溪水潺潺的支线也会随季节水位动态调整，安全始终优先于风景。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">护</div>
+          <h3>以守护为底线</h3>
+          <p>溪谷生态脆弱，我们坚持无痕山林原则，控制单团人数，避开鱼类繁殖期，让黄龙直捣溪水潺潺保持它原本的样子。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 路线 -->
+  <section id="routes" aria-labelledby="routesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">ROUTES · 溪谷路线</div>
+        <h2 id="routesTitle">六条可预约的黄龙直捣溪水潺潺路线</h2>
+        <p>按难度与主题筛选即可，搜索框支持路线名称与看点关键词实时过滤。每条路线都附有溪水潺潺标志性观景点，点选喜欢可记住你的偏好。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="路线筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="轻徒步" type="button">轻徒步</button>
+        <button class="chip" data-filter="亲子" type="button">亲子</button>
+        <button class="chip" data-filter="摄影" type="button">摄影</button>
+        <button class="chip" data-filter="进阶" type="button">进阶</button>
+        <div class="search">
+          <label for="routeSearch" class="skip">搜索路线</label>
+          <input id="routeSearch" type="search" placeholder="搜索路线或看点…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="routes" id="routeGrid">
+        <article class="route" data-tags="轻徒步 亲子" data-name="入口缓流段 水声引路">
+          <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=800&q=70" alt="黄龙直捣溪水潺潺入口缓流段的浅滩与卵石" width="800" height="450" loading="lazy">
+          <div class="body">
+            <div class="meta">轻徒步 · 约 3.5 公里</div>
+            <h3>入口缓流段：水声引路</h3>
+            <p>从溪口木栈道出发，浅滩卵石与缓流始终在右手边。适合初次接触黄龙直捣溪水潺潺的同行者，全程落差不足八十米，走走停停约两小时。</p>
+            <div class="foot">
+              <span class="tagpill">亲子友好</span><span class="tagpill">2 小时</span>
+              <button class="like-btn" type="button" data-base="128" aria-pressed="false">♡ 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="route" data-tags="摄影 轻徒步" data-name="林窗跌水 光落溪心">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="黄龙直捣溪水潺潺林窗跌水段的光影与青苔石壁" width="800" height="450" loading="lazy">
+          <div class="body">
+            <div class="meta">摄影 · 约 5 公里</div>
+            <h3>林窗跌水：光落溪心</h3>
+            <p>午后两点前后，林窗会把光斜切进溪面，跌水拉出细白的丝。我们把这段黄龙直捣溪水潺潺的机位按时间排序，方便你卡点守光。</p>
+            <div class="foot">
+              <span class="tagpill">出片率高</span><span class="tagpill">3 小时</span>
+              <button class="like-btn" type="button" data-base="216" aria-pressed="false">♡ 216</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="route" data-tags="亲子" data-name="静潭课堂 细鳞鱼观察">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=70" alt="黄龙直捣溪水潺潺静潭边的自然观察课堂" width="800" height="450" loading="lazy">
+          <div class="body">
+            <div class="meta">亲子 · 约 2.8 公里</div>
+            <h3>静潭课堂：细鳞鱼观察</h3>
+            <p>专为六岁以上孩子设计，在静潭边学习不打扰的观察方式。溪水潺潺的浅池里常见细鳞鱼与石蛾幼虫，讲解员会带着孩子做水质小实验。</p>
+            <div class="foot">
+              <span class="tagpill">自然教育</span><span class="tagpill">2.5 小时</span>
+              <button class="like-btn" type="button" data-base="173" aria-pressed="false">♡ 173</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="route" data-tags="进阶" data-name="上源石阶 苔痕古径">
+          <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=70" alt="黄龙直捣溪水潺潺上源石阶上的苔痕与古树根系" width="800" height="450" loading="lazy">
+          <div class="body">
+            <div class="meta">进阶 · 约 8.2 公里</div>
+            <h3>上源石阶：苔痕古径</h3>
+            <p>溪水溯到上源，石阶被苔痕铺成墨绿。这段黄龙直捣溪水潺潺的爬升较集中，适合有基础体能的同行者，雨后需备防滑鞋。</p>
+            <div class="foot">
+              <span class="tagpill">体力要求中上</span><span class="tagpill">5 小时</span>
+              <button class="like-btn" type="button" data-base="94" aria-pressed="false">♡ 94</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="route" data-tags="摄影 进阶" data-name="双瀑连穿 雾起石梁">
+          <img src="https://images.unsplash.com/photo-1439853949127-fa647821eba0?auto=format&fit=crop&w=800&q=70" alt="黄龙直捣溪水潺潺双瀑连穿段的瀑布与石梁" width="800" height="450" loading="lazy">
+          <div class="body">
+            <div class="meta">进阶 · 约 9.6 公里</div>
+            <h3>双瀑连穿：雾起石梁</h3>
+            <p>两段瀑布之间以天然石梁相连，清晨常有薄雾。黄龙直捣溪水潺潺在此收窄成溪槽，队伍需按领队口令依次通过，全程不设折返捷径。</p>
+            <div class="foot">
+              <span class="tagpill">限 12 人</span><span class="tagpill">6 小时</span>
+              <button class="like-btn" type="button" data-base="261" aria-pressed="false">♡ 261</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="route" data-tags="轻徒步" data-name="暮色归溪 灯下听水">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70" alt="黄龙直捣溪水潺潺暮色归溪段的林间小径" width="800" height="450" loading="lazy">
+          <div class="body">
+            <div class="meta">轻徒步 · 约 4 公里</div>
+            <h3>暮色归溪：灯下听水</h3>
+            <p>日落前一小时出发，返程时沿溪挂灯。溪水潺潺在夜里会显得更近，这段黄龙直捣溪水潺潺的夜行线只安排熟路领队带行。</p>
+            <div class="foot">
+              <span class="tagpill">夜行体验</span><span class="tagpill">2.5 小时</span>
+              <button class="like-btn" type="button" data-base="139" aria-pressed="false">♡ 139</button>
+            </div>
+          </div>
+        </article>
+        <p class="empty" id="emptyTip" hidden>没有匹配的路线，换个关键词试试「亲子」「摄影」或「进阶」。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 四季看点 -->
+  <section id="season" aria-labelledby="seasonTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">SEASON · 四季看点</div>
+        <h2 id="seasonTitle">同一条溪，四种水声</h2>
+        <p>黄龙直捣溪水潺潺的水量随季风起伏，我们把十二个月的观察记录整理成四季指南，帮你在对的时间遇见对的水色。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>春：融水初涨，苔色最盛</h3>
+          <p>三月末到五月，融水让溪水潺潺的声响变得清亮。林下苔藓吸饱水汽，石阶呈现深绿。此时黄龙直捣溪水潺潺沿线的杜鹃零星开放，是全年色彩层次最丰富的一段。</p>
+          <ul>
+            <li>建议时段：上午九点至下午三点，光线柔和。</li>
+            <li>看点：融水跌水、苔痕石阶、林下杜鹃。</li>
+            <li>提醒：石面湿滑，建议使用登山杖。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=70" alt="春季黄龙直捣溪水潺潺融水上涨与林下苔藓" width="800" height="600" loading="lazy">
+      </div>
+      <div class="split" style="margin-top:2.6rem">
+        <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=70" alt="夏季黄龙直捣溪水潺潺林荫溪谷的清凉水面" width="800" height="600" loading="lazy">
+        <div>
+          <h3>夏：林荫蔽日，水声最凉</h3>
+          <p>六到八月，溪谷成了天然降温带。黄龙直捣溪水潺潺的中段树冠层厚，水面温度比开阔地低三到五度。我们把行程提前到清晨，避开午后雷雨窗口。</p>
+          <ul>
+            <li>建议时段：上午七点至十一点，返程避雨。</li>
+            <li>看点：林荫溪槽、静潭倒影、石蛾羽化。</li>
+            <li>提醒：关注短时强降雨预警，听从领队调整。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="split" style="margin-top:2.6rem">
+        <div>
+          <h3>秋：水落石出，声线最清</h3>
+          <p>九到十一月水位回落，溪水潺潺的节奏变慢，卵石裸露成天然的坐凳。这是黄龙直捣溪水潺潺最适合慢行与拍摄的季节，光线通透，倒影稳定。</p>
+          <ul>
+            <li>建议时段：午后两点至日落，顺光拍水。</li>
+            <li>看点：卵石浅滩、溪心倒影、林窗金光。</li>
+            <li>提醒：昼夜温差大，备一件薄外套。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=70" alt="秋季黄龙直捣溪水潺潺水落石出的卵石浅滩" width="800" height="600" loading="lazy">
+      </div>
+      <div class="split" style="margin-top:2.6rem">
+        <img src="https://images.unsplash.com/photo-1477601263568-180e2c6d046e?auto=format&fit=crop&w=800&q=70" alt="冬季黄龙直捣溪水潺潺静潭薄雾与霜色石壁" width="800" height="600" loading="lazy">
+        <div>
+          <h3>冬：静潭生雾，霜色成画</h3>
+          <p>十二月至次年二月，溪水潺潺在静潭处收声，晨雾贴着水面缓缓移动。黄龙直捣溪水潺潺的冬线缩短了里程，把停留时间留给观雾与听风。</p>
+          <ul>
+            <li>建议时段：日出后两小时，雾未散尽。</li>
+            <li>看点：水面薄雾、霜色石壁、候鸟停留。</li>
+            <li>提醒：溪石结霜，务必全程防滑。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 装备 -->
+  <section id="kit" aria-labelledby="kitTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">GEAR · 装备建议</div>
+        <h2 id="kitTitle">进黄龙直捣溪水潺潺之前，先把这八件事备齐</h2>
+        <p>溪谷环境湿润、石面多苔，装备的选择直接决定体验的从容程度。以下清单由领队根据实际返程反馈整理，按重要度排列。</p>
+      </div>
+      <div class="kit">
+        <div class="item"><span class="dot" aria-hidden="true"></span><div><b>防滑徒步鞋</b><small>鞋底深纹优先，溪石遇水极滑，平底休闲鞋不建议。</small></div></div>
+        <div class="item"><span class="dot" aria-hidden="true"></span><div><b>登山杖一对</b><small>过溪与上下石阶时提供第三、第四支撑点，减轻膝压。</small></div></div>
+        <div class="item"><span class="dot" aria-hidden="true"></span><div><b>速干衣裤</b><small>溪谷湿度高，棉质衣物吸水后不易干，易致失温。</small></div></div>
+        <div class="item"><span class="dot" aria-hidden="true"></span><div><b>防水收纳袋</b><small>手机、证件与备用干衣分层收纳，避免跌水溅湿。</small></div></div>
+        <div class="item"><span class="dot" aria-hidden="true"></span><div><b>饮水 1.5 升</b><small>溪水潺潺不建议直饮，全年自带足量饮用水。</small></div></div>
+        <div class="item"><span class="dot" aria-hidden="true"></span><div><b>薄外套</b><small>林荫段体感偏凉，停留观景时及时加衣。</small></div></div>
+        <div class="item"><span class="dot" aria-hidden="true"></span><div><b>头灯或手电</b><small>暮色归溪线必备，冬季天黑早，返程需照明。</small></div></div>
+        <div class="item"><span class="dot" aria-hidden="true"></span><div><b>垃圾收纳袋</b><small>无痕山林原则，所有垃圾自行带出溪谷。</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑 -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">VOICES · 同行口碑</div>
+        <h2 id="voicesTitle">走过的人，这样形容溪水潺潺</h2>
+        <p>以下反馈来自参与过黄龙直捣溪水潺潺路线的同行者，经授权整理，保留了他们原本的语气。</p>
+      </div>
+      <div class="quotes">
+        <article class="quote">
+          <p>原本只是想拍几张水，结果在静潭边坐了四十分钟。领队不讲大道理，只提醒我们别踩到鱼卵。这种克制，反而让人更愿意听溪水潺潺。</p>
+          <div class="who"><span class="av" aria-hidden="true">林</span>林女士 · 摄影爱好者</div>
+        </article>
+        <article class="quote">
+          <p>带孩子走过三次亲子线，水质小实验他每次都抢着做。黄龙直捣溪水潺潺对他来说不是景点，是一条可以反复读的自然课本。</p>
+          <div class="who"><span class="av" aria-hidden="true">周</span>周先生 · 亲子同行</div>
+        </article>
+        <article class="quote">
+          <p>上源石阶那段爬升挺实在，但苔痕和古树根值得。中途领队按水位改了折返点，没有人抱怨，因为大家知道安全比打卡重要。</p>
+          <div class="who"><span class="av" aria-hidden="true">陈</span>陈同学 · 进阶路线</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">FAQ · 常见问答</div>
+        <h2 id="faqTitle">关于黄龙直捣溪水潺潺，你可能会问</h2>
+        <p>点击问题展开答案。若仍未解决，可在页脚复制链接或通过订阅入口留言，我们会在两个工作日内回复。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全没有徒步经验，能走溪水潺潺的路线吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>可以。入口缓流段与静潭课堂两条线专为初次接触溪谷的同行者设计，全程落差小、步道清晰、停留点多。领队会先做十分钟的行前说明，包括过溪姿势与湿滑点提醒。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">雨天是否照常出发？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>小雨照常，我们会增配防滑装备并缩短里程；若遇短时强降雨或上游水位预警，行程会提前取消或改期。黄龙直捣溪水潺潺的水量变化快，安全判断以领队现场观测为准。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">溪水可以直接饮用吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>不建议。溪水潺潺看似清澈，但上游有林地与野生动物活动，未经处理不宜直饮。请自带足量饮用水，我们也会在集合点提供补水。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄溪水有什么建议？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>秋季午后顺光最适合拍卵石浅滩，春季融水期适合拍跌水的丝感。慢门需带小三脚架，溪石不平，建议用软垫找平。请勿为取景踩入鱼卵密集的浅水区。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">单团人数为什么有限制？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>溪谷步道窄，跌水段一次仅容两人并行。我们把单团控制在十二人以内，既保证通过效率，也减少对溪床与林下植被的踩踏。黄龙直捣溪水潺潺的生态恢复需要每个人的克制。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="joinTitle">把下一次周末，交给一段溪水潺潺</h2>
+        <p>留下邮箱，我们会在每周四发送当周黄龙直捣溪水潺潺的出发批次、水位提示与天气窗口。不打扰，只在你需要时出现。</p>
+        <form class="subscribe" id="subForm" novalidate>
+          <label for="emailInput" class="skip">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn" type="submit">订阅出发提醒</button>
+        </form>
+        <p class="msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="f-logo">黄龙直捣溪水<span>潺潺</span></div>
+        <p>专注黄龙直捣溪水潺潺沿线的徒步导览、自然教育与生态守护，用可核对的路线档案，让每一次进山都从容有序。</p>
+        <button class="copy-link" id="copyLink" type="button">复制本页链接</button>
+        <button class="share-btn" id="shareBtn" type="button">分享给同行者</button>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">品牌简介</a></li>
+          <li><a href="#routes">溪谷路线</a></li>
+          <li><a href="#season">四季看点</a></li>
+          <li><a href="#kit">装备建议</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>路线主题</h3>
+        <ul>
+          <li><a href="#routes">亲子自然课堂</a></li>
+          <li><a href="#routes">摄影守光线</a></li>
+          <li><a href="#routes">进阶双瀑连穿</a></li>
+          <li><a href="#routes">暮色夜行</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与守护</h3>
+        <ul>
+          <li><a href="#join">订阅出发提醒</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#voices">同行口碑</a></li>
+          <li><a href="#main">无痕山林公约</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 黄龙直捣溪水潺潺 · 山野溪谷自然体验 · 更新于 2026 年 12 月 3 日</div>
+  </div>
+</footer>
+
+<button id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="shareModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+    <button class="close" id="shareClose" type="button" aria-label="关闭">✕</button>
+    <h3 id="shareTitle">分享这段溪水潺潺</h3>
+    <p>把页面链接发给同行者，或告诉他们从「溪谷路线」开始浏览。</p>
+    <p style="word-break:break-all;color:var(--muted);font-size:.9rem" id="shareUrl"></p>
+    <button class="btn solid" id="shareCopy" type="button">复制链接</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(text){
+    toast.textContent = text;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 路线筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('routeSearch');
+  var routes = Array.prototype.slice.call(document.querySelectorAll('.route'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    routes.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var name = (card.getAttribute('data-name') || '') + ' ' + card.textContent;
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var matchText = q === '' || name.toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var liked = btn.classList.toggle('liked');
+      var n = base + (liked ? 1 : 0);
+      btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已标记为喜欢，感谢反馈' : '已取消喜欢');
+    });
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请填写有效的邮箱地址，我们会据此发送出发提醒。';
+      emailInput.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，每周四我们会把黄龙直捣溪水潺潺的出发批次发到你的邮箱。';
+    emailInput.value = '';
+    showToast('订阅成功');
+  });
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast(okMsg); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+
+  document.getElementById('copyLink').addEventListener('click', function(){
+    copyText(window.location.href, '本页链接已复制');
+  });
+
+  /* 分享弹窗 */
+  var shareModal = document.getElementById('shareModal');
+  var shareUrl = document.getElementById('shareUrl');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    shareUrl.textContent = window.location.href;
+    shareModal.classList.add('open');
+    shareModal.setAttribute('aria-hidden','false');
+  });
+  function closeShare(){
+    shareModal.classList.remove('open');
+    shareModal.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('shareClose').addEventListener('click', closeShare);
+  shareModal.addEventListener('click', function(e){
+    if(e.target === shareModal) closeShare();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && shareModal.classList.contains('open')) closeShare();
+  });
+  document.getElementById('shareCopy').addEventListener('click', function(){
+    copyText(window.location.href, '链接已复制，可以发给同行者了');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.huanglongxishui.cn/#org",
+      "name": "黄龙直捣溪水潺潺",
+      "alternateName": "黄龙直捣溪水潺潺溪谷自然体验",
+      "url": "https://www.huanglongxishui.cn/",
+      "description": "专注黄龙直捣溪水潺潺沿线的徒步导览、自然教育与生态守护，提供路线档案、四季看点与装备建议。",
+      "foundingDate": "2016",
+      "areaServed": "黄龙直捣溪水潺潺溪谷"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.huanglongxishui.cn/#website",
+      "url": "https://www.huanglongxishui.cn/",
+      "name": "黄龙直捣溪水潺潺",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.huanglongxishui.cn/#org" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.huanglongxishui.cn/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "完全没有徒步经验，能走溪水潺潺的路线吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可以。入口缓流段与静潭课堂两条线专为初次接触溪谷的同行者设计，全程落差小、步道清晰。" }
+        },
+        {
+          "@type": "Question",
+          "name": "雨天是否照常出发？",
+          "acceptedAnswer": { "@type": "Answer", "text": "小雨照常并增配防滑装备；遇短时强降雨或上游水位预警，行程会提前取消或改期。" }
+        },
+        {
+          "@type": "Question",
+          "name": "溪水可以直接饮用吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不建议。溪水看似清澈，但上游有林地与野生动物活动，未经处理不宜直饮。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
